@@ -485,8 +485,16 @@
       {
         "id": "borrower-forms",
         "label": "Borrower Forms",
-        "count": 7,
+        "count": 8,
         "items": [
+         {
+            "id": "11801157648",
+            "name": "Borrower Ownership and Property Status Certification Form",
+            "type": "Form",
+            "status": "available",
+            "monday": "https://cdn.prod.website-files.com/67c8baa0074bec6e6b3d7b29/6b1c7c35f05f5a5baf5d9011_BORROWER%20OWNERSHIP%20AND%20PROPERTY%20STATUS%20CERTIFICATION%202026%20-%20SimplyPMG.%202.docx",
+            "filename": "Borrower Ownership and Property Status Certification Form 2026"
+          },
           {
             "id": "11801157644",
             "name": "Condominium Project Questionnaire Form",
@@ -548,7 +556,7 @@
       {
         "id": "other-forms",
         "label": "Other Forms",
-        "count": 1,
+        "count": 2,
         "items": [
           {
             "id": "11801085042",
@@ -557,6 +565,14 @@
             "status": "available",
             "monday": "https://cdn.prod.website-files.com/67c8baa0074bec6e6b3d7b29/6a4581c08adc74294794d218_SimplyPMG.pro%20Mortgagee%20Loss%20Payee%20Clause%20v1.pdf",
             "filename": "SimplyPMG.pro Mortgagee Loss Payee Clause v1"
+          },
+          {
+            "id": "11801085042",
+            "name": "Property Inspection Waiver 1",
+            "type": "Form",
+            "status": "available",
+            "monday": "https://cdn.prod.website-files.com/67c8baa0074bec6e6b3d7b29/6b1c7c52397b40ddcf785efc_SIMPLYPMG%20-%20PROPERTY%20INSPECTION%20WAIVER%201.docx",
+            "filename": "SimplyPMG.pro Property Inspection Waiver 1"
           }
         ]
       }
